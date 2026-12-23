@@ -1,0 +1,55 @@
+product_id,product_name,category,unit_cost_egp,list_price_egp
+P001,Amoxicillin 500mg 16 caps,Prescription,72.5,85.0
+P002,Metformin 850mg 30 tabs,Prescription,54.24,62.0
+P003,Atorvastatin 20mg 30 tabs,Prescription,123.23,145.0
+P004,Omeprazole 20mg 14 caps,Prescription,58.24,70.0
+P005,Amlodipine 5mg 30 tabs,Prescription,50.31,58.0
+P006,Insulin pen 100IU/ml,Prescription,501.68,620.0
+P007,Levothyroxine 50mcg 50 tabs,Prescription,39.37,48.0
+P008,Clopidogrel 75mg 28 tabs,Prescription,179.24,210.0
+P009,Azithromycin 500mg 3 tabs,Prescription,95.64,110.0
+P010,Losartan 50mg 30 tabs,Prescription,81.15,95.0
+P011,Salbutamol inhaler,Prescription,60.05,75.0
+P012,Prednisolone 5mg 20 tabs,Prescription,24.03,30.0
+P013,Paracetamol 500mg 20 tabs,OTC,25.44,38.0
+P014,Ibuprofen 400mg 20 tabs,OTC,32.95,45.0
+P015,Cold & flu sachets 10,OTC,46.9,70.0
+P016,Antacid chewable 24,OTC,40.51,55.0
+P017,Cough syrup 120ml,OTC,44.98,65.0
+P018,Nasal spray 15ml,OTC,41.81,60.0
+P019,Oral rehydration salts 10,OTC,28.56,40.0
+P020,Antihistamine 10mg 20 tabs,OTC,35.64,52.0
+P021,Throat lozenges 24,OTC,33.8,48.0
+P022,Diclofenac gel 50g,OTC,52.68,80.0
+P023,Vitamin D3 5000IU 30 caps,Vitamins,154.13,260.0
+P024,Vitamin C 1000mg effervescent 20,Vitamins,75.47,120.0
+P025,Multivitamin 30 tabs,Vitamins,207.59,310.0
+P026,Omega-3 1000mg 60 caps,Vitamins,279.05,420.0
+P027,Iron + folic acid 30 tabs,Vitamins,56.81,95.0
+P028,Zinc 50mg 30 tabs,Vitamins,86.65,140.0
+P029,Calcium + D3 60 tabs,Vitamins,154.25,230.0
+P030,Vitamin B complex 30 tabs,Vitamins,50.93,85.0
+P031,Infant formula stage 1 400g,Baby Care,474.54,540.0
+P032,Infant formula stage 2 400g,Baby Care,442.14,520.0
+P033,Diapers size 3 pack 54,Baby Care,393.41,455.0
+P034,Diapers size 4 pack 46,Baby Care,413.8,465.0
+P035,Baby wipes 72,Baby Care,66.39,75.0
+P036,Baby shampoo 300ml,Baby Care,118.3,135.0
+P037,Diaper rash cream 100g,Baby Care,101.78,120.0
+P038,Teething gel 10g,Baby Care,79.39,90.0
+P039,Sunscreen SPF50 50ml,Personal Care,220.28,385.0
+P040,Moisturizing cream 100ml,Personal Care,169.21,260.0
+P041,Toothpaste 100ml,Personal Care,30.74,55.0
+P042,Mouthwash 500ml,Personal Care,63.64,110.0
+P043,Hand sanitizer 250ml,Personal Care,39.51,65.0
+P044,Anti-dandruff shampoo 400ml,Personal Care,127.2,190.0
+P045,Deodorant 150ml,Personal Care,89.47,140.0
+P046,Lip balm,Personal Care,33.21,60.0
+P047,Digital thermometer,Medical Devices,131.48,180.0
+P048,Blood pressure monitor (arm),Medical Devices,1291.41,1650.0
+P049,Glucometer kit,Medical Devices,679.52,950.0
+P050,Glucose test strips 50,Medical Devices,412.67,520.0
+P051,Pulse oximeter,Medical Devices,496.21,690.0
+P052,Nebulizer (compressor),Medical Devices,1806.77,2300.0
+P053,Elastic bandage 10cm,Medical Devices,36.75,45.0
+P054,Disposable masks box 50,Medical Devices,78.88,110.0
