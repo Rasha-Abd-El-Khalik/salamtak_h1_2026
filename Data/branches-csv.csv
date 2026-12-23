@@ -1,0 +1,11 @@
+branch_id,branch_name,city,opened_on,area_sqm,manager
+B01,Maadi,Cairo,2015-03-01,140,Hany Fawzy
+B02,Nasr City,Cairo,2016-07-15,165,Mona Adel
+B03,Heliopolis,Cairo,2014-11-20,150,Karim Lotfy
+B04,Zamalek,Cairo,2018-02-10,95,Dina Samir
+B05,Dokki,Giza,2017-09-05,120,Ahmed Nabil
+B06,Mohandessin,Giza,2019-04-12,130,Rania Hassan
+B07,6th of October,Giza,2021-01-25,180,Omar Tarek
+B08,New Cairo,Cairo,2020-06-30,200,Salma Youssef
+B09,Smouha,Alexandria,2018-10-01,125,Tamer Ezzat
+B10,Sidi Gaber,Alexandria,2022-03-14,110,Nourhan Ali
